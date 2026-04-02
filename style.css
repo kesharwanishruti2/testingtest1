@@ -1,0 +1,17 @@
+
+.card{
+            padding:34px;
+            border:40px solid rgb(46, 7, 7);
+            margin:50px;
+            background-color:aqua;
+            width:40%;
+            height:auto;
+        }
+        button{
+            padding:20px;
+            border-radius:10%;
+            box-sizing: border-box;
+            margin:20px;
+            background-color:aliceblue;
+            color:lightslategray;
+        }
